@@ -1,0 +1,2 @@
+company,period,currency,revenue,net_income,total_assets,total_liabilities,total_equity,notes
+Example Corp,2023-12-31,USD,1000000,150000,5000000,3000000,2000000,Add any notes about data quality or extraction challenges here
